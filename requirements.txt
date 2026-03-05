@@ -1,0 +1,7 @@
+langchain==0.1.11
+langchain-google-genai==0.0.12
+langchain-community==0.0.28
+neo4j==5.15.0
+google-generativeai==0.3.5
+python-dotenv==1.0.0
+pydantic==2.5.0
