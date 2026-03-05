@@ -2,7 +2,7 @@
 from neo4j import GraphDatabase
 
 URI = "neo4j+s://de650ef1.databases.neo4j.io"
-AUTH = ("de650ef1", "uk39ojSkmI57z6C4u68zVaV5XRORz0JxAWqvods3kZ0")
+AUTH = ("db_user", "db_url")
 
 d = GraphDatabase.driver(URI, auth=AUTH)
 with d.session() as s:
